@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f7">
+  <title>404 — Page Not Found | Anvesh Dev</title>
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100svh; display: flex; flex-direction: column;
+      background: #f5f6f7; color: #17191c;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system,
+        BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    header {
+      padding: 25px 7%; display: flex; align-items: center; gap: 13px;
+      animation: fadeDown .7s ease both;
+    }
+    .logo { width: 43px; height: 43px; object-fit: contain; border-radius: 12px; }
+    .brand { font-size: 15px; font-weight: 700; letter-spacing: -.4px; }
+    .brand span { display: block; margin-top: 3px; color: #777e86; font-size: 11px; font-weight: 400; }
+    main {
+      flex: 1; display: flex; flex-direction: column; align-items: center;
+      justify-content: center; text-align: center; padding: 25px 20px 90px;
+    }
+    .error-code {
+      font-size: clamp(125px, 25vw, 230px); font-weight: 850;
+      line-height: .85; letter-spacing: -12px; color: #202327;
+      animation: float 4s ease-in-out infinite, fadeUp .9s ease both;
+    }
+    .error-code span { color: #aeb3b9; }
+    .line {
+      width: 42px; height: 3px; background: #202327; border-radius: 10px;
+      margin: 35px auto 24px; animation: expand .8s ease both;
+    }
+    h1 {
+      font-size: clamp(24px, 4vw, 32px); font-weight: 700;
+      letter-spacing: -1px; animation: fadeUp .8s .15s ease both;
+    }
+    .description {
+      max-width: 350px; margin-top: 12px; color: #737a82;
+      font-size: 14px; line-height: 1.7;
+      animation: fadeUp .8s .25s ease both;
+    }
+    .actions {
+      display: flex; gap: 12px; margin-top: 30px;
+      animation: fadeUp .8s .35s ease both;
+    }
+    .button {
+      min-height: 50px; padding: 0 23px; display: inline-flex;
+      align-items: center; justify-content: center;
+      border: 1px solid #202327; border-radius: 14px;
+      font-family: inherit; font-size: 14px; font-weight: 600;
+      text-decoration: none; cursor: pointer;
+      transition: background .2s ease, transform .2s ease;
+    }
+    .primary { background: #202327; color: #fff; }
+    .primary:hover { background: #34383e; transform: translateY(-2px); }
+    .secondary { background: transparent; color: #202327; }
+    .secondary:hover { background: #e8eaed; transform: translateY(-2px); }
+    footer { padding: 23px; text-align: center; color: #858b92; font-size: 12px; }
+    footer strong { color: #34383e; font-weight: 650; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeDown { from { opacity: 0; transform: translateY(-12px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes expand { from { width: 0; opacity: 0; } to { width: 42px; opacity: 1; } }
+    @media (max-width: 480px) {
+      header { padding: 21px 6%; }
+      .error-code { letter-spacing: -7px; }
+      .actions { width: 100%; max-width: 260px; flex-direction: column; }
+      .button { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img class="logo" src="/favicon.png" alt="Anvesh Nikam logo">
+    <div class="brand">
+      Anvesh Dev
+      <span>Designed &amp; built by Anvesh Nikam</span>
+    </div>
+  </header>
+  <main>
+    <div class="error-code">4<span>0</span>4</div>
+    <div class="line"></div>
+    <h1>Page not found.</h1>
+    <p class="description">
+      The page you're looking for doesn't exist,
+      has been moved, or is temporarily unavailable.
+    </p>
+    <div class="actions">
+      <a class="button primary" href="https://anveshdev-7.github.io/">Back to Home</a>
+      <button class="button secondary" type="button" onclick="history.back()">Go Back</button>
+    </div>
+  </main>
+  <footer>
+    © <span id="year"></span> <strong>Anvesh Nikam</strong>. All rights reserved.
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
