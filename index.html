@@ -207,8 +207,8 @@ html.lite{--tint:rgba(6,7,16,.84)}
 .d-desc b{color:#fff}
 
 /* reveal */
-.reveal{opacity:1;transform:translate3d(0,22px,0);transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:var(--d,0s)}
-.reveal.in{opacity:1;transform:none}
+.reveal{opacity:0;transform:translate3d(0,16px,0);transition:opacity .48s var(--ease),transform .48s var(--ease);transition-delay:var(--d,0s);will-change:opacity,transform}
+.reveal.in{opacity:1;transform:translate3d(0,0,0)}
 .toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,30px);will-change:transform,opacity;background:#fff;color:#111;padding:11px 20px;border-radius:999px;font-size:13px;font-weight:500;opacity:0;transition:.4s var(--ease);z-index:200}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
@@ -221,11 +221,11 @@ html.lite{--tint:rgba(6,7,16,.84)}
   .dock a .lbl{display:block;font-size:9px;font-weight:600;letter-spacing:.01em;line-height:1}
 }
 /* soft pop when the site opens */
-#top>.card{animation:pagePop .6s cubic-bezier(.22,1.18,.36,1) backwards}
-#top>.card:nth-child(2){animation-delay:.09s}
-#top>.card:nth-child(3){animation-delay:.18s}
-#top>.card:nth-child(n+4){animation-delay:.27s}
-@keyframes pagePop{from{opacity:0;scale:.94;translate:0 14px}to{opacity:1;scale:1;translate:0 0}}
+#top>.card{animation:pagePop .48s cubic-bezier(.2,.75,.2,1) both}
+#top>.card:nth-child(2){animation-delay:.07s}
+#top>.card:nth-child(3){animation-delay:.14s}
+#top>.card:nth-child(n+4){animation-delay:.18s}
+@keyframes pagePop{from{opacity:0;transform:translate3d(0,12px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
