@@ -4,16 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Contact — Anvesh Nikam</title>
-<meta name="description" content="Get in touch with Anvesh about a website, app or other project.">
+<meta name="description" content="Contact Anvesh Nikam about a website, app or digital project.">
 <meta name="theme-color" content="#1b1d3a">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://anveshdev-7.github.io/contact.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Anvesh Nikam">
 <meta property="og:title" content="Contact — Anvesh Nikam">
-<meta property="og:description" content="Get in touch with Anvesh about a website, app or other project.">
+<meta property="og:description" content="Contact Anvesh Nikam about a website, app or digital project.">
 <meta property="og:url" content="https://anveshdev-7.github.io/contact.html">
+<meta property="og:image" content="https://anveshdev-7.github.io/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contact — Anvesh Nikam">
+<meta name="twitter:description" content="Contact Anvesh Nikam about a website, app or digital project.">
+<meta name="twitter:image" content="https://anveshdev-7.github.io/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
@@ -27,18 +33,57 @@
 <nav class="dock" aria-label="Main navigation"><a href="index.html" class="" data-label="Home" aria-label="Home"><svg class="off" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-house"/></svg><svg class="on" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-house-f"/></svg><span class="lbl">Home</span></a><a href="projects.html" class="" data-label="Projects" aria-label="Projects"><svg class="off" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-briefcase"/></svg><svg class="on" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-briefcase-f"/></svg><span class="lbl">Projects</span></a><a href="skills.html" class="" data-label="Skills" aria-label="Skills"><svg class="off" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-code"/></svg><svg class="on" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-code-f"/></svg><span class="lbl">Skills</span></a><a href="services.html" class="" data-label="Services" aria-label="Services"><svg class="off" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-stack"/></svg><svg class="on" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-stack-f"/></svg><span class="lbl">Services</span></a><a href="about.html" class="" data-label="About" aria-label="About"><svg class="off" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-user"/></svg><svg class="on" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-user-f"/></svg><span class="lbl">About</span></a><a href="contact.html" class="active" data-label="Contact" aria-label="Contact" aria-current="page"><svg class="off" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-paper-plane-tilt"/></svg><svg class="on" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-paper-plane-tilt-f"/></svg><span class="lbl">Contact</span></a></nav>
 <main class="column page-main">
 
-<section class="card page-intro"><div class="label left">Start a conversation</div><h1 class="page-title">Contact</h1><p class="page-subtitle">Have a question or an idea? Share a little about what you’re planning.</p></section>
-<section class="card contact"><div class="label">Project enquiries</div><h3>Let’s connect</h3><p>Send the project details, what you need and any deadline.</p><a class="mail" href="mailto:anveshnikam95@gmail.com">anveshnikam95@gmail.com</a><div class="row"><a class="pill" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=anveshnikam95%40gmail.com&amp;su=Project%20enquiry" target="_blank" rel="noopener">Email on Gmail</a><button class="pill" id="copy" type="button">Copy address</button></div></section>
-<section class="card below"><div class="label left">Helpful details to include</div><ul class="chips" style="padding:0;gap:8px"><li>What you want to build</li><li>Example websites</li><li>Required pages</li><li>Expected timeline</li></ul></section>
-<div class="toast" id="toast">Email address copied</div>
-<div class="foot"><span class="logo"><img src="/favicon.png" alt="Anvesh Nikam logo" width="92" height="92" loading="lazy" decoding="async"></span>© 2026 Anvesh Nikam</div>
-</main>
+<section class="card page-intro">
+  <span class="page-kicker">Get in touch</span><h1 class="page-title">Contact</h1>
+  <p class="page-subtitle">Have an idea, a question or a website that needs improvement? Send a short description and I’ll know where to start.</p>
+</section>
+<section class="card">
+  <div class="contact-layout">
+    <div class="contact-main">
+      <span class="page-kicker">Project enquiries</span><h2>Let’s build something useful.</h2>
+      <p>Email is the best way to share the details. Include what you want to build, who it is for and any important deadline.</p>
+      <a class="contact-address" href="mailto:anveshnikam95@gmail.com">anveshnikam95@gmail.com</a>
+      <div class="contact-actions">
+        <a class="pill" href="mailto:anveshnikam95@gmail.com?subject=Project%20enquiry">Send an email ↗</a>
+        <button class="pill" id="copy-email" type="button">Copy email</button>
+      </div>
+      <p class="copy-toast" id="copy-feedback" aria-live="polite"></p>
+    </div>
+    <aside class="contact-side"><h3>Helpful details to include</h3><ul>
+      <li>What you want to create or improve</li>
+      <li>Pages or features you need</li>
+      <li>Examples or visual references</li>
+      <li>Your preferred timeline</li>
+    </ul></aside>
+  </div>
+</section>
+<section class="card page-bottom-cta"><div><h2 style="font-size:18px;margin-bottom:5px">Want to explore first?</h2><p>Take a look at the projects page.</p></div><a class="pill" href="projects.html">Browse projects</a></section>
 <script>
-document.getElementById("copy").addEventListener("click",function(){
-  var t=document.getElementById("toast");
-  function done(){t.classList.add("show");setTimeout(function(){t.classList.remove("show")},1800)}
-  if(navigator.clipboard){navigator.clipboard.writeText("anveshnikam95@gmail.com").then(done,done)}else{done()}
-});
+(function(){
+  var button=document.getElementById("copy-email");
+  var feedback=document.getElementById("copy-feedback");
+  if(!button||!feedback)return;
+  button.addEventListener("click",async function(){
+    var value="anveshnikam95@gmail.com",success=false;
+    try{
+      if(navigator.clipboard&&window.isSecureContext){
+        await navigator.clipboard.writeText(value);
+        success=true;
+      }else{
+        var field=document.createElement("textarea");
+        field.value=value;field.setAttribute("readonly","");
+        field.style.position="fixed";field.style.opacity="0";
+        document.body.appendChild(field);field.select();
+        success=document.execCommand("copy");
+        field.remove();
+      }
+    }catch(error){success=false;}
+    feedback.textContent=success?"Email address copied.":"Copy was blocked. Select the email address above to copy it.";
+  });
+})();
 </script>
+<div class="foot"><span class="logo"><img src="/favicon.png" alt="Anvesh Nikam logo" width="92" height="92" loading="lazy" decoding="async"></span>© <span class="year"></span> Anvesh Nikam</div>
+</main>
+<script>document.querySelectorAll(".year").forEach(function(el){el.textContent=new Date().getFullYear()});</script>
 </body>
 </html>
