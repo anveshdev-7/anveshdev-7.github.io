@@ -218,7 +218,7 @@ html.lite{--tint:rgba(6,7,16,.84)}
 
 /* Refined layouts for the dedicated portfolio pages. */
 .page-main{
-  width:min(720px,calc(100vw / var(--z) - 100px));
+  width:min(720px,calc(100vw / var(--z) - 160px));
   gap:14px;
   padding:54px 0 140px;
 }
