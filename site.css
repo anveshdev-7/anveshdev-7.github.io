@@ -322,3 +322,18 @@ html.lite{--tint:rgba(6,7,16,.84)}
   .dock{box-sizing:border-box;width:calc(100vw - 20px);max-width:420px;justify-content:space-between}
   .dock a{flex:1 1 0;width:auto;min-width:0}
 }
+
+
+/* Slightly more compact desktop layout on inner pages; home stays unchanged. */
+@media(min-width:900px){
+  body.compact-page{--z:1.15}
+}
+@media(min-width:1280px){
+  body.compact-page{--z:1.35}
+}
+@media(min-width:1600px){
+  body.compact-page{--z:1.55}
+}
+@media(min-width:2200px){
+  body.compact-page{--z:1.9}
+}
