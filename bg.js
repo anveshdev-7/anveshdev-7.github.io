@@ -13,12 +13,12 @@
     v.muted=true;
     v.playsInline=true;
     v.preload="none";
-    v.src="bg.mp4";
-    v.load();
     v.addEventListener("loadedmetadata",function(){
       try{var t=parseFloat(sessionStorage.getItem(KEY));if(t>0&&t<v.duration)v.currentTime=t}catch(e){}
       var p=v.play();if(p&&p.catch)p.catch(function(){});
     },{once:true});
+    v.src="bg.mp4";
+    v.load();
   }
   if("requestIdleCallback" in window)requestIdleCallback(start,{timeout:1800});
   else setTimeout(start,700);
